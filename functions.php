@@ -10,8 +10,16 @@ function hihatsound_enqueue_styles() {
     }
 
     //poddklippning
-    if (is_page('poddklippning')) {
+    if (is_page_template('templates/template.podd.php')) {
         wp_enqueue_style('hihatsound-poddklippning', get_template_directory_uri() . '/css/podd.css');
+    }
+
+    if (is_page_template('templates/template.event.php')) {
+        wp_enqueue_style('hihatsound-eventplanering', get_template_directory_uri() . '/css/event.css');
+    }
+
+    if (is_page_template('templates/template.about.php')) {
+        wp_enqueue_style('hihatsound-om-mig', get_template_directory_uri() . '/css/about.css');
     }
 }
 
@@ -34,8 +42,10 @@ add_theme_support('post-thumbnails');
 
 //egna bildstorlekar till post thumbnail
 //mindre bilder som presenterar tjänster eller steg i processen
-// add_image_size('info-image-small', 250, 300, array('center', 'center'));
-add_image_size('info-image', ['class' => 'info-image']);
+add_image_size('info-image', 200, 250, array('center', 'center'));
+// add_image_size('info-image', ['class' => 'info-image']);
 
 //stora bilder som tar upp hela skärmens bredd
 add_image_size('decoration-image', ['class' => 'decoration-image']);
+
+add_image_size('podd-image', 100, 100, array('center', 'center'));

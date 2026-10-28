@@ -41,7 +41,8 @@ h3 {
 /**************************************************************************************
     GLOBAL CSS
 ***************************************************************************************/
-.book-button-frontpage {
+.book-button-frontpage,
+.brown-book-button {
     display: inline-block;
     border: none;
     border-radius: 15px;
@@ -55,6 +56,16 @@ h3 {
     text-decoration: none;
     text-align: center;
     line-height: 50px;
+}
+
+.brown-book-button {
+    margin-top: 15px;
+    margin-left: 40px;
+}
+
+.brown-book-button:hover {
+    background-color: #413636;
+    cursor: pointer;
 }
 
 /* a small presentation of each site */
@@ -201,8 +212,8 @@ h3 {
     IMAGES
 ***************************************************************************************/
 .info-image {
-    width: 270px;
-    height: 320px;
+    /* width: 270px;
+    height: 320px; */
     border-radius: 20px;
     object-fit: cover;
 } 

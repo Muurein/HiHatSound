@@ -2,7 +2,7 @@
 
 <main>
     <div class="hero-image-area">
-        <img class="hero-image" ngSrc="assets/images/hero.png" width="1920" height="400" alt="ett mixerbord">
+        <img class="hero-image" ngSrc="assets/images/hero.png" width="1920" height="400" alt="ett mixerbord" />
         <button class="book-button-frontpage"><a routerLink="/contact">Boka ett första möte</a></button>
     </div>
 
@@ -21,20 +21,22 @@
                         the_post();
                         ?>
 
-                    <article class="info-article">
-                
-                        <div class="info-image-div">
-                            <?php the_post_thumbnail('info-image-small'); ?>
-                        </div>
-                            
-                        <h2><?php the_title(); ?></h2>
-                        <p><?php the_content(); ?></p> <!--gör kanske om till en div, har det i kattcaf+eet och det är nog av en anledning-->
+                        <article class="info-article">
+                    
+                            <div class="info-image-div">
+                                <?php the_post_thumbnail('info-image'); ?>
+                            </div>
+                                
+                            <h3><?php the_title(); ?></h3>
+                            <p><?php the_content(); ?></p> <!--gör kanske om till en div, har det i kattcaf+eet och det är nog av en anledning-->
 
-                    </article>
-                    <?php
+                        </article>
+                        <?php
                     }
                 }
             ?>
+
+            
             
             <!--Eventplanering-->
             <!-- <article class="info-article">
@@ -50,7 +52,7 @@
         </div>
     </div>
 
-    <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/mixerbord1.png" alt="ett mixerbord">
+    <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/mixerbord1.png" alt="ett mixerbord" />
 
     <article class="home-course-article">
         <h2>Kurs i poddklippning</h2>
