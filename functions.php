@@ -14,13 +14,23 @@ function hihatsound_enqueue_styles() {
         wp_enqueue_style('hihatsound-poddklippning', get_template_directory_uri() . '/css/podd.css');
     }
 
+    //eventplanering
     if (is_page_template('templates/template.event.php')) {
         wp_enqueue_style('hihatsound-eventplanering', get_template_directory_uri() . '/css/event.css');
     }
 
+    //kurs
+    if (is_page_template('templates/template.course.php')) { 
+        wp_enqueue_style('hihatsound-kurs', get_template_directory_uri() . '/css/course.css');
+    }
+
+    //om mig
     if (is_page_template('templates/template.about.php')) {
         wp_enqueue_style('hihatsound-om-mig', get_template_directory_uri() . '/css/about.css');
     }
+
+
+
 }
 
 add_action('wp_enqueue_scripts', 'hihatsound_enqueue_styles');

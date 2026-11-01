@@ -4,6 +4,7 @@
     */
 ?>
 
+<?php get_header(); ?>
 
 <h1>Eventplanering</h1>
 
@@ -36,3 +37,8 @@
 </div>
 
 <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/mixerbord1.png" alt="ett mixerbord" />
+
+<!--fixa posts där thumbnails är bilderna och gör ett bildspel, om inte WP har ett bättre sätt att göra ett bildspel på-->
+
+
+<?php get_footer(); ?>
