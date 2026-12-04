@@ -12,7 +12,7 @@ these have additional rules in styles.css:
 */
 
 /*hero-image */
-.hero-image-area {
+/* .hero-image-area {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -48,39 +48,16 @@ these have additional rules in styles.css:
     color: #F5F3EC;
     text-decoration: none;
     cursor: pointer;
-}
+} */
 
-
+/**************************************************************************************
+    INFORMATION ABOUT SERVICES AND COURSE
+***************************************************************************************/
 /* information about services */
 .info-section h2 {
     margin-top: 30px;
     margin-bottom: 20px;
 }
-
-
-/* .info-image-div {
-    @include m.info-image-div-small;
-} */
-
-
-/* links that link from info to the service's own site */
-/* a {
-    color: #1F88BD;
-    text-decoration: underline;
-}
-
-a:hover {
-    color: #B48F74;
-    cursor: pointer;
-}
-
-a:visited {
-    color: #1F88BD;
-} */
-
-
-/* wide images used for decoration */
-
 
 
 /* introduction to course */
@@ -101,17 +78,22 @@ a:visited {
 }
 
 
+
+/**************************************************************************************
+***************************************************************************************
+    LARGE SCREENS
+***************************************************************************************
+***************************************************************************************/
 @media (min-width: 1024px) {
 
-    .book-button-frontpage {
+    /* .book-button-frontpage {
         border-radius: 30px;
         height: 60px;
-    }
-
-     /* .info-section {
-        @include m.info-section-large;
     } */
 
+    /**************************************************************************************
+        INFORMATION ABOUT SERVICES AND COURSE
+    ***************************************************************************************/
     .info-flexbox  {
         width: 60%;
     } 
@@ -119,15 +101,6 @@ a:visited {
     .info-section h2 {
         margin-bottom: 35px;
     }
-/* 
-    .info-image-div {
-        @include m.info-image-div-large;
-    }
-*/
-
-
-
-
 
     .home-course-article {
         max-width: 30%;

@@ -10,11 +10,6 @@ these have additional rules in styles.css:
 - .decoration-image
 */
 
-/* main {
-    margin-right: auto;
-    margin-left: auto;
-     width: 70%;
-} */
 
 /*sections about steps and prices*/
 .info-section h2,
@@ -23,27 +18,6 @@ these have additional rules in styles.css:
     margin-top: 30px;
     margin-bottom: 20px;
 }
-
-/* .info-article {
-    @include m.info-article-small; /*styles.css
-} */
-
-/* .info-article h3,
-.info-article p {
-    @include m.info-article-text-small /*styles.css
-} */
-
-/* .info-image-div {
-    @include m.info-image-div-small; /*styles.css
-} */
-
-/* .info-image {
-    @include m.info-image-small; /*styles.css
-} */
-
-/* .p-presentation {
-    @include m.p-presentation-small; /*styles.css
-} */
 
 .prices-article {
     margin-top: 10px;
@@ -132,41 +106,150 @@ these have additional rules in styles.css:
 }  */
 
 
+/**************************************************************************************
+    EVENT GALLERY
+***************************************************************************************/
+
+.event-gallery-section {
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.event-gallery-section h2 {
+    margin-bottom: 30px;
+}
+
+.event-gallery {
+    position: relative;
+    margin-right: auto;
+    margin-left: auto;
+    width: 92%;
+    max-width: 1120px;
+}
+
+/* The horizontally scrolling image row */
+.event-gallery__track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 200px;
+    gap: 16px;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+
+    padding: 4px 2px 14px;
+
+    scrollbar-width: none;
+}
+
+/* Hide scrollbar in Chrome, Safari and Edge */
+.event-gallery__track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Individual image */
+.event-gallery__slide {
+    margin: 0;
+    width: 200px;
+    scroll-snap-align: start;
+}
+
+.event-gallery__image {
+    display: block;
+    width: 200px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+}
 
 
+/* Arrow buttons */
+.event-gallery__button {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+
+    display: grid;
+    place-items: center;
+
+    transform: translateY(-50%);
+
+    border: none;
+    border-radius: 10px;
+    width: 48px;
+    height: 64px;
+
+    background-color: rgba(65, 54, 54, 0.45);
+    color: rgba(245, 243, 236, 0.8);
+
+    font-size: 30px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.event-gallery__button--prev {
+    left: 4px;
+}
+
+.event-gallery__button--next {
+    right: 4px;
+}
+
+/* More solid appearance when hovering */
+.event-gallery__button:not(:disabled):hover {
+    background-color: rgba(65, 54, 54, 0.95);
+    color: #FFFFFF;
+}
+
+/* Buttons at the beginning and end of the gallery */
+.event-gallery__button:disabled {
+    opacity: 0.2;
+    cursor: default;
+}
+
+
+
+/* Keyboard accessibility */
+.event-gallery__button:focus-visible,
+.event-gallery__track:focus-visible {
+    outline: 2px solid #1F88BD;
+    outline-offset: 3px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+
+    .event-gallery__button {
+        width: 42px;
+        height: 56px;
+        font-size: 26px;
+    }
+
+}
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+
+    .event-gallery__track {
+        scroll-behavior: auto;
+    }
+
+    .event-gallery__button {
+        transition: none;
+    }
+
+}
 
 @media (min-width: 1024px) {
     
-    /*sections about steps and prices*/
-    /* .info-section {
-        @include m.info-section-large; 
-    }
-
-    .info-flexbox  {
-        @include m.info-article-flexbox; 
-    }
-
-    .info-section h2 {
-        margin-bottom: 35px;
-    }
-
-    .info-image-div {
-        @include m.info-image-div-large;  
-    }
-
-    .info-image {
-        @include m.info-image-large; 
-    }
-
-
-    .decoration-image {
-        @include m.decoration-image-large; /
-    }
-
-    .p-presentation { 
-        @include m.p-presentation-large; 
-    } */
-
+   
     .prices {
         margin-right: auto;
         margin-left: auto;

@@ -9,7 +9,7 @@
 <h1>Poddklippning</h1>
 
 <div class="info-section">
-    <h2>Vad du får hjälp med</h2>
+    <h2 id="help-h2">Vad du får hjälp med</h2>
 
     <div class="info-flexbox">
         <?php
@@ -38,9 +38,9 @@
 
 <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/mixerbord1.png" alt="ett mixerbord" />
 
-<div class="info-section">
+<section class=" prices info-section info-section-prices">
     <h2>Paket och priser</h2>
-    <p class="p-presentation">Vid arbeten som ligger utanför paketen eller vid justeringar av befintliga paket - görs separat bedömning och offert på förfrågan</p>
+    <p class="p-presentation">Vid arbeten som ligger utanför paketen eller vid justeringar av befintliga paket - görs separat bedömning och offert på förfrågan</p> 
 
     <div class="prices-gridbox">
         <?php
@@ -61,7 +61,7 @@
             }
         ?>
     </div>
-</div>
+</section>
 
 <div class="image-and-button">
     <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/laptop.png" alt="en laptop" />
@@ -73,8 +73,8 @@
 </div>
 
 <!--A podd portfolio to show which podds the company has worked on-->
-<h2>Poddar jag har klippt</h2>
-<div class="gridbox portfolio-div">
+<h2 class="podds-h2" >Poddar jag har klippt</h2>
+<div class="portfolio-flexbox portfolio-div">
     <?php 
         //sort posts by date
         $portfolio_query = new WP_Query([
@@ -93,8 +93,12 @@
                 <article class="portfolio-article">
                     <?php the_post_thumbnail('podd-image', array('class' => 'podd-image')); ?>
 
-                    <p><?php the_title(); ?></p>
-                    <a class="spotify-link"><?php the_content(); ?></p>
+                    <h3><?php the_title(); ?></h3>
+
+                    <div class="spotify-link">
+                        <?php the_content(); ?>
+                    </div>
+                    <!-- <a class="spotify-link"><?php the_content(); ?></a> -->
                 </article>
 
                 <?php

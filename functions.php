@@ -29,7 +29,10 @@ function hihatsound_enqueue_styles() {
         wp_enqueue_style('hihatsound-om-mig', get_template_directory_uri() . '/css/about.css');
     }
 
-
+    //kontakt
+    if (is_page_template('templates/template.contact.php')) { 
+        wp_enqueue_style('hihatsound-kontakt', get_template_directory_uri() . '/css/contact.css');
+    }
 
 }
 
@@ -44,6 +47,29 @@ function register_my_menus() {
         'main-menu' => 'Huvudmeny'
     ));  
 }
+
+
+//BLÄDDERGALLERI
+function enqueue_event_gallery_script() {
+
+    if (is_page_template('templates/template.event.php')) {
+
+        $script_path = get_stylesheet_directory() . '/javascript/event-gallery.js';
+
+        wp_enqueue_script(
+            'event-gallery',
+            get_stylesheet_directory_uri() . '/javascript/event-gallery.js',
+            [],
+            file_exists($script_path) ? filemtime($script_path) : '1.0',
+            true
+        );
+
+    }
+
+}
+
+add_action('wp_enqueue_scripts', 'enqueue_event_gallery_script');
+
 
 
 //BILDHANTERING

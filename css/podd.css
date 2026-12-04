@@ -10,13 +10,12 @@ these have additional rules in styles.css:
 - .decoration-image
 */
 
-/* main {
-    margin-right: auto;
-    margin-left: auto;
-     width: 70%;
-} */
 
 /*sections about steps and prices*/
+.info-section-prices {
+    margin-top: 0px;
+}
+
 .info-section h2,
 .prices h2,
 .podds h2 {
@@ -24,26 +23,9 @@ these have additional rules in styles.css:
     margin-bottom: 20px;
 }
 
-/* .info-article {
-    @include m.info-article-small; /*styles.css
-} */
-
-/* .info-article h3,
-.info-article p {
-    @include m.info-article-text-small /*styles.css
-} */
-
-/* .info-image-div {
-    @include m.info-image-div-small; /*styles.css
-} */
-
-/* .info-image {
-    @include m.info-image-small; /*styles.css
-} */
-
-/* .p-presentation {
-    @include m.p-presentation-small; /*styles.css
-} */
+.prices h2 {
+    margin-top: 20px;
+}
 
 .prices-article {
     margin-top: 10px;
@@ -59,12 +41,6 @@ these have additional rules in styles.css:
 
 
 
-/*wide images used for decoration*/
-/* .decoration-image {
-    @include m.decoration-image-small; /*styles.css
-} */
-
-
 /*white box with "book"-button */
 .image-and-button {
     display: flex;
@@ -74,25 +50,24 @@ these have additional rules in styles.css:
 
 .book-button-div {
     position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     border-radius: 30px;
     box-sizing: border-box;
     padding: 1.2em;
     width: 220px;
     height: 150px;
     background-color: #F5F3EC;
-    align-items: center;
 }
-
-/* .brown-book-button {
-    @include m.brown-book-button-small; till styles.css
-    margin-top: 15px;
-    margin-left: 40px;
-} */
-
-
 
 
 /*podd-portfolio*/
+.podds-h2 {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
 .podds-divs {
     display: flex;
     flex-direction: column;
@@ -100,25 +75,26 @@ these have additional rules in styles.css:
     margin-left: auto;
     margin-bottom: 30px;
     width: 70%;
+
+}
+
+.portfolio-article h3 {
+    font-size: 18px;
     text-align: center;
 }
 
-/* .podds-divs a {
-    color: #413636;
-    font-weight: 600;
-}
-
-.podds-divs a:hover {
-    color: #1F88BD;
-}*/
-
 .spotify-link {
     color: #413636;
-    font-weight: 600;
+    text-decoration: underline;
+}
+
+.spotify-link p {
+    font-size: 14px;
 }
 
 .spotify-link:hover {
     color: #1F88BD;
+    cursor: pointer;
 }
 
 .spotify-link:visited {
@@ -126,46 +102,12 @@ these have additional rules in styles.css:
 }
 
 
-/* .podd-image {
-    width: 200px;
-    height: 200px;
-}  */
 
 
 
 
 
 @media (min-width: 1024px) {
-    
-    /*sections about steps and prices*/
-    /* .info-section {
-        @include m.info-section-large; 
-    }
-
-    .info-flexbox  {
-        @include m.info-article-flexbox; 
-    }
-
-    .info-section h2 {
-        margin-bottom: 35px;
-    }
-
-    .info-image-div {
-        @include m.info-image-div-large;  
-    }
-
-    .info-image {
-        @include m.info-image-large; 
-    }
-
-
-    .decoration-image {
-        @include m.decoration-image-large; /
-    }
-
-    .p-presentation { 
-        @include m.p-presentation-large; 
-    } */
 
     .prices {
         margin-right: auto;
@@ -173,30 +115,16 @@ these have additional rules in styles.css:
         width: 60%;
     }
 
-    #prices-gridbox {
+     .prices-gridbox {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
+        gap: 30px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }   
 
-    }
-
-    .grid-item-1 {
-        grid-column: 1;
-        grid-row: 1;
-    }
-
-    .grid-item-2 {
-        grid-column: 1;
-        grid-row: 2;
-    }
-
-    .grid-item-3 {
-        grid-column: 2;
-        grid-row: 1;
-    }
-
-    .grid-item-4 {
-        grid-column: 2;
-        grid-row: 2;
+    .prices-article {
+        max-width: 100%;
     }
 
 
@@ -213,9 +141,6 @@ these have additional rules in styles.css:
         line-height: 1.2em;
     }
 
-    /* .brown-book-button {
-        @include m.brown-book-button-large; /*styles.css
-    } */
 
     /*podd-portfolio*/
     .portfolio-flexbox {

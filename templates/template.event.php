@@ -9,7 +9,7 @@
 <h1>Eventplanering</h1>
 
 <div class="info-section">
-    <h2>Vad du får hjälp med</h2>
+    <h2 id="help-h2">Vad du får hjälp med</h2>
 
     <div class="info-flexbox">
         <?php
@@ -39,6 +39,83 @@
 <img class="decoration-image" src="<?php echo get_template_directory_uri(); ?>/css/images/mixerbord1.png" alt="ett mixerbord" />
 
 <!--fixa posts där thumbnails är bilderna och gör ett bildspel, om inte WP har ett bättre sätt att göra ett bildspel på-->
+<?php
+    $event_gallery = new WP_Query([
+        // 'post_type' => 'post',
+        // 'post_status' => 'publish',
+        'category_name' => 'event-galleri',
+        'posts_per_page' => 15,
+        'orderby' => 'date',
+        'order' => 'DESC',
+        // 'ignore_sticky_posts' => true,
+        'no_found_rows' => true,
+        'meta_query' => [
+            [
+                'key' => '_thumbnail_id',
+                'compare' => 'EXISTS',
+            ],
+        ],
+    ]);
 
+    if ($event_gallery->have_posts()) {
+?>
 
+    <section class="event-gallery-section">
+
+        <h2>Bilder från våra event</h2>
+
+        <div class="event-gallery" data-event-gallery>
+
+            <button 
+                class="event-gallery__button event-gallery__button--prev"
+                type="button"
+                aria-label="Visa föregående bild"
+                disabled
+            >
+                <span aria-hidden="true">&#10094;</span>
+            </button>
+
+            <div class="event-gallery__track"
+                 role="region"
+                 aria-label="Bildspel från våra event"
+                 tabindex="0">
+
+                <?php
+                    while ($event_gallery->have_posts()) :
+                        $event_gallery->the_post();
+                ?>
+
+                    <figure class="event-gallery__slide">
+
+                        <?php
+                            echo wp_get_attachment_image(
+                                get_post_thumbnail_id(),
+                                'info-image',
+                                false,
+                                [
+                                    'class' => 'info-image event-gallery__image',
+                                    'loading' => 'lazy',
+                                    'decoding' => 'async',
+                                ]
+                            );
+                        ?>
+
+                    </figure>
+
+                <?php endwhile; ?>
+
+            </div>
+
+            <button class="event-gallery__button event-gallery__button--next" type="button" aria-label="Visa nästa bild">
+                <span aria-hidden="true">&#10095;</span>
+            </button>
+
+        </div>
+    </section>
+
+<?php
+    }
+
+    wp_reset_postdata();
+?>
 <?php get_footer(); ?>

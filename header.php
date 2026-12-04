@@ -27,31 +27,6 @@
     <?php wp_head(); ?>
 </head>
 <body>
-    <!-- <header>
-    <nav id="main-menu">
-        <ul>
-            
-            <li class="branding">
-                <a routerLink="/home"><img class="logo" src="/assets/HiHat_logo_white_original.png" alt="logga" ></a>
-            </li>
-
-            
-            <li class="hamburger" (click)="toggleMainMenu()">
-                <i class="material-icons">{{ isMainMenuOpen ? "close" : "menu" }}</i>
-            </li>
-
-            
-            <li class="menu-content" [class.is-open]="isMainMenuOpen">
-                <a class="menu-item top-item" routerLink="/home">Hem</a>
-                <a class="menu-item" routerLink="/podd" >Poddklippning</a>
-                <a class="menu-item" routerLink="/event" >Eventplanering</a>
-                <a class="menu-item" routerLink="/course" >Kurs</a>
-                <a class="menu-item" routerLink="/about" >Om mig</a>
-                <a class="menu-item" routerLink="/contact" >Kontakt</a>
-            </li>
-        </ul>
-    </nav>
-</header> -->
 
     <!--huvudmeny-->
     <header class="main-header">

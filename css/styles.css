@@ -34,9 +34,28 @@ h2 {
   font-size: 24px;
 }
 
+#help-h2 {
+    margin-bottom: 35px;
+}
+
+/* #prices-title {
+    margin-top: 20px;
+} */
+
 h3 {
   font-size: 20px;
 }
+
+.wp-block-paragraph a,
+.wp-block-paragraph a:visited {
+    color:#1F88BD;
+}
+
+.wp-block-paragraph a:hover {
+    color: #413636;
+}
+
+
 
 /**************************************************************************************
     GLOBAL CSS
@@ -61,7 +80,7 @@ h3 {
 
 .brown-book-button {
     margin-top: 15px;
-    margin-left: 40px;
+    /* margin-left: 40px; */
 }
 
 .brown-book-button:hover,
@@ -80,10 +99,18 @@ h3 {
 
 /* sections of text + image that presents a service or a step of a service */
 .info-article {
+    /* margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 40px;
+    width: 70%;  */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     margin-right: auto;
     margin-left: auto;
     margin-bottom: 40px;
-    width: 70%; 
+    width: 70%;
+    text-align: center;
 }
 
 .info-section h3,
@@ -94,13 +121,8 @@ h3 {
     width: 250px;
 }
 
-/* .info-image-div {
 
-} */
 
-/* .info-image {
-
-} */
 
 
 /**************************************************************************************
@@ -133,12 +155,7 @@ h3 {
     height: 120px;
 }
 
-/* .company-name {
-    font-size: 24px;
-    line-height: 1.1;
-    letter-spacing: 3px;
-    font-weight: 300;
-} */
+
 
 /* hamburgemeny*/
 .hamburger {
@@ -169,19 +186,18 @@ h3 {
 }
 
 .menu {
+    padding: 0;
     list-style: none;
     text-align: center;
 }
 
 .menu-item a {
-    display: block;
-    /* padding: 12px 20px;
-    font-size: 16px;
-    color: #FFFFFF;  
-    text-decoration: none; */
-    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #FFFFFF;
     text-align: center;
-    height: 60px;
+    height: 50px;
     color: #FFFFFF;  /*menu-text-color*/
     line-height: 60px;
     text-decoration: none;
@@ -213,10 +229,15 @@ h3 {
 /**************************************************************************************
     IMAGES
 ***************************************************************************************/
+.info-image-div {
+    margin-right: auto;
+    margin-left: auto;
+}
+
 .info-image {
-    /* width: 270px;
-    height: 320px; */
     border-radius: 20px;
+    width: 200px;
+    height: 250px;
     object-fit: cover;
 } 
 
@@ -239,7 +260,7 @@ footer {
     margin-left: auto;
     margin-right: auto;
     margin-bottom: 3em;
-    max-width: 85%;
+    width: 85%;
     margin-top: 50px;
     border-top: 1px solid #000000;
 }
@@ -251,6 +272,7 @@ footer div {
     justify-content: center;
     gap: 1em;
     margin-top: 3em;
+    width: 100%;
 }
 
 /* social media icons */
@@ -291,10 +313,6 @@ footer div {
         width: 40%;
     }
 
-    /* .info-article {
-
-    } */
-
     .info-section {
         margin-top: 50px;
     }
@@ -305,41 +323,6 @@ footer div {
         margin-right: auto;
         margin-left: auto;
     }
-/* 
-    .info-image-div {
-        @include m.info-image-div-large;
-    } */
-/* 
-      .info-image {
-        @include m.info-image-large;
-    } */
-
-    /* .decoration-image {
-        @include m.decoration-image-large;
-    } */
-
-    /* @mixin decoration-image-large {
-    margin-top: 15px;
-    margin-bottom: 15px;
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
-} */
-/* 
-@mixin info-image-large {
-    width: 300px;
-    height: 350px;
-    border-radius: 20px;
-    object-fit: cover;
-} */
-
-/* @mixin info-image-div-large {
-    margin-right: auto;
-    margin-left: auto;
-    margin-bottom: 40px;
-    width: 270px;
-    height: 320px;
-} */
 
 
 
@@ -373,21 +356,27 @@ footer div {
         
     }
 
+    .menu-item a {
+        /* margin-right: 12px; */
+        padding-left: 12px;
+        padding-right: 12px; 
+        border-bottom: none;
+    }
+
     .menu-item a:hover {
         border-radius: 30px;
         background-color: #413636;
         color: white;
     }
 
+
     /**************************************************************************************
         IMAGES
     ***************************************************************************************/
-    .info-image {
-        width: 300px;
-        height: 350px;
-        border-radius: 20px;
-        object-fit: cover;
+    .info-image-div {
+        margin-bottom: 10px;
     }
+
 
     .decoration-image {
         margin-top: 15px;
@@ -397,11 +386,14 @@ footer div {
         object-fit: cover;
     }
 
+
     /**************************************************************************************
     FOOTER
     ***************************************************************************************/
     footer {
         flex-direction: row;
+        justify-content: center;
+        align-items: center;
     }
 
     footer div {
