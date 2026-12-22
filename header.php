@@ -37,7 +37,7 @@
                 </a>
             </div>
 
-            <button class="hamburger" id="hamburger" aria-label="Öppna meny">
+            <button class="hamburger" id="hamburger" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-menu">
                 <span class="hamburger-lines"></span>
                 <span class="hamburger-lines"></span>
                 <span class="hamburger-lines"></span>
@@ -45,6 +45,13 @@
         </div>
 
         <nav class="main-menu" id="main-menu">
-            <?php wp_nav_menu(array('theme_location' => 'main-menu')); ?>
+            <?php 
+                wp_nav_menu(array(
+                'theme_location' => 'main-menu',
+                'container'      => false,
+                'menu_class'     => 'menu',
+                'depth'          => 2,
+                'fallback_cb'    => false
+                )); ?>
         </nav>
     </header>

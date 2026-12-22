@@ -1,32 +1,8 @@
-/* .p-presentation {
-    @include m.p-presentation-small;
-} */
-
-.wpcf7-form {
-    margin-top: 5em;
-        display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 25px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-top: 20px;
-    padding-bottom: 20px;
-    border-radius: 20px;
-    width: 70%;
-    height: auto;
-    background-color: #413636; 
+.wpcf7 {
+    margin-bottom: 6em;
 }
-
-/* .wpcf7 form.wpcf7-form {
-    background-color: red !important;
-    border: 5px solid blue !important;
-    min-height: 200px;
-    padding: 30px !important;
-    width: 70% !important;
-    box-sizing: border-box;
-} */
-/* .wpcf7-form {
+.wpcf7-form {
+    /* margin-top: 5em; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -34,15 +10,40 @@
     margin-left: auto;
     margin-right: auto;
     padding-top: 20px;
-    padding-bottom: 20px;
+    padding-bottom: 5px;
     border-radius: 20px;
-    width: 70%;
+    width: 90%;
     height: auto;
-    background-color: #413636;
-}  */
+    background-color: #413636; 
+}
 
+.wpcf7-form p {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    align-items: center;
+    width: 100%;
+}
+
+.wp-block-heading {
+    margin-top: 2em;
+} 
+
+.wp-block-paragraph {
+    margin-top: 1em;
+} 
+
+
+
+
+.wpcf7-form-control-wrap {
+    display: block;
+    width: 70%;
+}
 
 .wpcf7 .course-form-label {
+    /* display: block; */
+    margin-top: 0;
     width: 70%;
     text-align: center;
     color: white;
@@ -52,18 +53,26 @@
 
 
 .wpcf7 .course-form-input {
+    display: block;
+    box-sizing: border-box;
     margin-top: 10px;
     margin-bottom: 20px;
     border: none;
     border-radius: 25px;
-    width: 70%;
+    width: 100%;
     height: 2.5em;
+    /* margin-top: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 25px;
+    width: 70%;
+    height: 2.5em; */
 }
-.wpcf7 p {
+/* .wpcf7 p {
     width: 100%;
     margin: 0;
     text-align: center;
-}
+} */
 
 /* .course-form-button {
     @include m.brown-book-button-small;
@@ -75,6 +84,19 @@
     color: v.$primary-color;
     cursor: pointer;
 } */
+ .wpcf7 .course-form-button {
+    /* display: block; */
+    margin: 0 auto;
+    width: 140px;
+    height: 46px;
+    line-height: 46px;
+    font-size: 18px;
+}
+
+.course-form-button:hover {
+    background-color: #F5F3EC;
+    color: #413636;
+}
 
 
 /* for large screens */
@@ -85,9 +107,9 @@
     } */
 
 
-    .course-form {
-        width: 35%;
-    }
+   .wpcf7-form {
+        width: 70%;
+    } 
 
     /* .course-form-button {
         @include m.brown-book-button-large;

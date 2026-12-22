@@ -34,6 +34,17 @@ function hihatsound_enqueue_styles() {
         wp_enqueue_style('hihatsound-kontakt', get_template_directory_uri() . '/css/contact.css');
     }
 
+    //huvudmeny - javascript
+    $script_path = get_template_directory() . "/javascript/main.js";
+
+    wp_enqueue_script(
+        'hihatsound-main',
+        get_template_directory_uri() . '/javascript/main.js',
+        array(),
+        file_exists($script_path) ? filemtime($script_path) : '1.0',
+        true
+    );
+
 }
 
 add_action('wp_enqueue_scripts', 'hihatsound_enqueue_styles');
